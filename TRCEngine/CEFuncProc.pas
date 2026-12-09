@@ -2262,7 +2262,8 @@ end;   }
 
 function GetUserNameFromPID(ProcessId: DWORD): string;
 //credits to Alice0725
-//https://tr.cc/{$IFDEF windows}
+//https://tr.cc/
+{$IFDEF windows}
 type
   PTOKEN_USER = ^TOKEN_USER;
 var
