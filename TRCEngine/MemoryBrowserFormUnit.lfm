@@ -1855,7 +1855,7 @@ object MemoryBrowser: TMemoryBrowser
         end
         object miExceptionRegionAutoAddAllocs: TMenuItem
           AutoCheck = True
-          Caption = 'Automatically add allocated memory by CE as watched regions'
+          Caption = 'Automatically add allocated memory by TRC as watched regions'
           Visible = False
           OnClick = miExceptionRegionAutoAddAllocsClick
         end

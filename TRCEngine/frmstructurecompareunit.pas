@@ -418,7 +418,7 @@ resourcestring
   rsInvalidGroup = 'Group %d address %s (%s) is not valid';
   rsTooSmallAlign = 'Alignsize must be greater than 0';
   rsSPSInvalidstruct = 'Invalid structure pointerfile';
-  rsSPSNeedNewCE = 'You''ll need a newer CE version to open this file';
+  rsSPSNeedNewCE = 'You''ll need a newer TRC version to open this file';
   rsSPSNoError = 'No error';
   rsSPSUnlock = 'Unlock (%.8x-%.8x)';
   rsSPSLock = 'Lock';

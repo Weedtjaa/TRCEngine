@@ -77,7 +77,7 @@ uses DBK32functions, ProcessHandlerUnit, symbolhandler, simpleaobscanner,
   commonTypeDefs, symbolhandlerstructs, globals;
 
 resourcestring
-  rsDBVMLevelNotFor32Bit = 'DBVM level debug does not work on the 32-bit CE';
+  rsDBVMLevelNotFor32Bit = 'DBVM level debug does not work on the 32-bit TRC';
   rsDBVMFunctionNeedsDBVM = 'Sorry, but you need DBVM for DBVM level debugging';
 
 

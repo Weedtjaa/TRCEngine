@@ -128,7 +128,7 @@ resourcestring
   rsDefault = 'Default';
   rsMax = 'Max';
   rsNewFoldername = 'New foldername';
-  rsCETrainerMaker = 'CE trainer maker';
+  rsCETrainerMaker = 'TRC trainer maker';
   rsARCHIVE = ' ARCHIVE:';
   rsDECOMPRESSOR = ' DECOMPRESSOR:';
   rsInvalidIcon = '(Invalid icon)';

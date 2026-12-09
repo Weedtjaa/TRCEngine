@@ -194,7 +194,7 @@ object frmAutoInject: TfrmAutoInject
         OnClick = Coderelocation1Click
       end
       object miCallLua: TMenuItem
-        Caption = 'Call CE Lua Function'
+        Caption = 'Call TRC Lua Function'
         ShortCut = 16460
         OnClick = miCallLuaClick
       end
@@ -228,14 +228,14 @@ object frmAutoInject: TfrmAutoInject
     end
   end
   object OpenDialog1: TOpenDialog
-    Title = 'Open CE assembly file'
+    Title = 'Open TRC assembly file'
     DefaultExt = '.CEA'
     Filter = 'TRCEngine Assembly (*.CEA)|*.CEA|All Files (*.*)|*.*'
     Left = 8
     Top = 40
   end
   object SaveDialog1: TSaveDialog
-    Title = 'Save CE assembly file'
+    Title = 'Save TRC assembly file'
     DefaultExt = '.CEA'
     Filter = 'TRCEngine Assembly (*.CEA)|*.CEA|All Files (*.*)|*.*'
     Options = [ofOverwritePrompt, ofHideReadOnly, ofEnableSizing]

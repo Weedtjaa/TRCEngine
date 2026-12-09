@@ -1314,7 +1314,7 @@ resourcestring
   rsBusy = '<busy>';
   rsFileInUse = '<File in use>';
   rsPleaseWait = '<Processing>';
-  rsCEError = 'CE Error:';
+  rsCEError = 'TRC Error:';
   rsPart = ' part ';
   rsChangeValue = 'Change value';
   rsGiveTheNewValueForTheSelectedAddressEs = 'Give the new value for the selected address(es)';

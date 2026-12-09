@@ -431,7 +431,7 @@ object frmUltimap2: TfrmUltimap2
         AnchorSideRight.Side = asrBottom
         Left = 5
         Height = 19
-        Hint = 'CE will write the results to disk as quickly as possible but won''t process it until the recording is stopped, or a filter function is being used.'
+        Hint = 'TRC will write the results to disk as quickly as possible but won''t process it until the recording is stopped, or a filter function is being used.'
         Top = 175
         Width = 112
         Caption = 'Process data later'

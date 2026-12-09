@@ -678,7 +678,7 @@ msgid "VirtualAlloc failed. You probably don't have enough virtual memory free. 
 msgstr ""
 
 #: bigmemallochandler.rscepointerscanmemorymanager
-msgid "CE Pointerscan memory manager"
+msgid "TRC Pointerscan memory manager"
 msgstr ""
 
 #: byteinterpreter.rsbibyte
@@ -2669,7 +2669,7 @@ msgid " ARCHIVE:"
 msgstr ""
 
 #: frmexetrainergeneratorunit.rscetrainermaker
-msgid "CE trainer maker"
+msgid "TRC trainer maker"
 msgstr ""
 
 #: frmexetrainergeneratorunit.rsdecompressor
@@ -3469,7 +3469,7 @@ msgid "Lock"
 msgstr "Verouiller"
 
 #: frmstructurecompareunit.rsspsneednewce
-msgid "You'll need a newer CE version to open this file"
+msgid "You'll need a newer TRC version to open this file"
 msgstr ""
 
 #: frmstructurecompareunit.rsspsnoerror
@@ -4349,7 +4349,7 @@ msgid "Cancel"
 msgstr "Annuler"
 
 #: mainunit.rsceerror
-msgid "CE Error:"
+msgid "TRC Error:"
 msgstr ""
 
 #: mainunit.rschangevalue
@@ -4681,7 +4681,7 @@ msgid "This button will try to cancel the current scan. Click twice to force an 
 msgstr ""
 
 #: mainunit.rsthislistishuge
-msgid "This list is huge and deleting multiple items will require CE to traverse the whole list and can take a while. Are you sure?"
+msgid "This list is huge and deleting multiple items will require TRC to traverse the whole list and can take a while. Are you sure?"
 msgstr ""
 
 #: mainunit.rstrytutorial
@@ -4709,7 +4709,7 @@ msgid " was clicked at positon "
 msgstr ""
 
 #: mainunit.rswhatareyousayingyouregoingtocontinueusingceillegal
-msgid "WHAT!!! Are you saying you're going to continue using CE ILLEGALLY??? If you say yes, i'm going to mail the cops to get you and send you to jail!!!"
+msgid "WHAT!!! Are you saying you're going to continue using TRC ILLEGALLY??? If you say yes, i'm going to mail the cops to get you and send you to jail!!!"
 msgstr ""
 
 #: mainunit.rswhatdoyouwantthegroupnametobe
@@ -4804,7 +4804,7 @@ msgid "Disable cheat"
 msgstr ""
 
 #: mainunit.strdontbother
-msgid "Don't even bother. TRCEngine uses the main thread to receive messages when the scan is done, freeze it and CE will crash!"
+msgid "Don't even bother. TRCEngine uses the main thread to receive messages when the scan is done, freeze it and TRC will crash!"
 msgstr ""
 
 #: mainunit.strenablecheat
@@ -5683,7 +5683,7 @@ msgid "The region at %s was partially or completely unreadable"
 msgstr ""
 
 #: opensave.rstheversionofisincompatiblewiththisceversion
-msgid "The version of %s is incompatible with this CE version"
+msgid "The version of %s is incompatible with this TRC version"
 msgstr ""
 
 #: opensave.rsthisisnotavalidcheattable
@@ -5712,7 +5712,7 @@ msgid "The file patcher can't be loaded by TRCEngine!"
 msgstr ""
 
 #: opensave.strcantloadprotectedfile
-msgid "This trainer is protected from being opened by CE. Now go away!!!"
+msgid "This trainer is protected from being opened by TRC. Now go away!!!"
 msgstr ""
 
 #: opensave.strcorrupticon
@@ -6557,7 +6557,7 @@ msgid "Base Address"
 msgstr ""
 
 #: pointerscannerfrm.rsceinjectedpointerscan
-msgid "CE Injected Pointerscan"
+msgid "TRC Injected Pointerscan"
 msgstr ""
 
 #: pointerscannerfrm.rscurrentlevel
@@ -8925,7 +8925,7 @@ msgstr ""
 
 #: tformsettings.cballocsaddtowatchedregions.caption
 msgctxt "tformsettings.cballocsaddtowatchedregions.caption"
-msgid "Automatically add allocated memory by CE as watched regions"
+msgid "Automatically add allocated memory by TRC as watched regions"
 msgstr ""
 
 #: tformsettings.cbalwaysaskforpassword.caption
@@ -8941,7 +8941,7 @@ msgid "Always force load modules"
 msgstr ""
 
 #: tformsettings.cbalwaysforceload.hint
-msgid "When enabled CE's internal injectDLL routine will not use loadlibrary in the target at all and always use manual mapping to load the dll"
+msgid "When enabled TRC's internal injectDLL routine will not use loadlibrary in the target at all and always use manual mapping to load the dll"
 msgstr ""
 
 #: tformsettings.cbalwayssigntable.caption
@@ -9042,7 +9042,7 @@ msgid "Never change memory protection when editing"
 msgstr ""
 
 #: tformsettings.cbneverchangeprotection.hint
-msgid "When enabled CE will never call \"VirtualProtectEx\" before it changes memory. This means that read-only memory can not be changed then.  (code is usually read only)"
+msgid "When enabled TRC will never call \"VirtualProtectEx\" before it changes memory. This means that read-only memory can not be changed then.  (code is usually read only)"
 msgstr ""
 
 #: tformsettings.cboldpointeraddmethod.caption
@@ -9150,7 +9150,7 @@ msgid "Enable write logging by default"
 msgstr ""
 
 #: tformsettings.cbwriteloggingon.hint
-msgid "When enabled CE will record writes done by the user and allows the user to undo those changes"
+msgid "When enabled TRC will record writes done by the user and allows the user to undo those changes"
 msgstr ""
 
 #: tformsettings.cgalltypes.caption
@@ -9243,7 +9243,7 @@ msgid "Extra"
 msgstr "Extra"
 
 #: tformsettings.gbunexpectedexceptionhandling.caption
-msgid "When CE starts default behaviour for unexpected breakpoints"
+msgid "When TRC starts default behaviour for unexpected breakpoints"
 msgstr ""
 
 #: tformsettings.generalsettings.caption
@@ -9260,7 +9260,7 @@ msgid "Debugger interface config"
 msgstr ""
 
 #: tformsettings.groupbox3.caption
-msgid "Use the following CE Kernel routines instead of the original windows version"
+msgid "Use the following TRC Kernel routines instead of the original windows version"
 msgstr ""
 
 #: tformsettings.groupbox4.caption
@@ -10084,7 +10084,7 @@ msgid "Replace"
 msgstr "Remplacer"
 
 #: tfrmautoinject.micalllua.caption
-msgid "Call CE lua function"
+msgid "Call TRC lua function"
 msgstr ""
 
 #: tfrmautoinject.mifindnext.caption
@@ -10113,7 +10113,7 @@ msgstr "Nouvel onglet"
 
 #: tfrmautoinject.opendialog1.title
 msgctxt "tfrmautoinject.opendialog1.title"
-msgid "Open CE assembly file"
+msgid "Open TRC assembly file"
 msgstr ""
 
 #: tfrmautoinject.paste1.caption
@@ -10132,7 +10132,7 @@ msgstr "Sauvegarder sous..."
 
 #: tfrmautoinject.savedialog1.title
 msgctxt "TFRMAUTOINJECT.SAVEDIALOG1.TITLE"
-msgid "Open CE assembly file"
+msgid "Open TRC assembly file"
 msgstr ""
 
 #: tfrmautoinject.syntaxhighlighting1.caption
@@ -14497,7 +14497,7 @@ msgid "Not"
 msgstr "N'est pas :"
 
 #: tmainform.cbnot.hint
-msgid "When checked CE will find everything EXCEPT the value/range you've given"
+msgid "When checked TRC will find everything EXCEPT the value/range you've given"
 msgstr ""
 
 #: tmainform.cbpausewhilescanning.caption
@@ -15953,7 +15953,7 @@ msgstr ""
 
 #: tmemorybrowser.miexceptionregionautoaddallocs.caption
 msgctxt "TMEMORYBROWSER.MIEXCEPTIONREGIONAUTOADDALLOCS.CAPTION"
-msgid "Automatically add allocated memory by CE as watched regions"
+msgid "Automatically add allocated memory by TRC as watched regions"
 msgstr ""
 
 #: tmemorybrowser.miexceptionregionmanagelist.caption

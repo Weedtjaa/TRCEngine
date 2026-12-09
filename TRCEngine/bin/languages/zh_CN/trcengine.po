@@ -29,7 +29,7 @@ msgstr "这表示你没有运行 DBVM, 但你的系统随时可以运行它"
 
 #: aboutunit.rsthismeansthatyoursystemisrunningdbvm
 msgid "This means that your system is running dbvm. This means ce will make use of some advanced tools that are otherwise unavailable"
-msgstr "这表示你的系统正在运行 DBVM.以及 CE 还可以使用一些更先进的工具"
+msgstr "这表示你的系统正在运行 DBVM.以及 TRC 还可以使用一些更先进的工具"
 
 #: aboutunit.rsthismeansthatyouwillneedanewcpuinteltobeabletouset
 msgid "This means that you will need a new cpu (intel) to be able to use the advanced dbvm options"
@@ -674,8 +674,8 @@ msgid "VirtualAlloc failed. You probably don't have enough virtual memory free. 
 msgstr "VirtualAlloc 失败. 你可能没有足够可用的系统内存. 现在改用64位版本的代替"
 
 #: bigmemallochandler.rscepointerscanmemorymanager
-msgid "CE Pointerscan memory manager"
-msgstr "[CE 指针扫描] 内存管理器"
+msgid "TRC Pointerscan memory manager"
+msgstr "[TRC 指针扫描] 内存管理器"
 
 #: byteinterpreter.rsbibyte
 msgid "(byte)"
@@ -2651,8 +2651,8 @@ msgid " ARCHIVE:"
 msgstr " 档案文件(Archive):"
 
 #: frmexetrainergeneratorunit.rscetrainermaker
-msgid "CE trainer maker"
-msgstr "CE 修改器制作器"
+msgid "TRC trainer maker"
+msgstr "TRC 修改器制作器"
 
 #: frmexetrainergeneratorunit.rsdecompressor
 msgid " DECOMPRESSOR:"
@@ -3435,7 +3435,7 @@ msgid "Lock"
 msgstr ""
 
 #: frmstructurecompareunit.rsspsneednewce
-msgid "You'll need a newer CE version to open this file"
+msgid "You'll need a newer TRC version to open this file"
 msgstr "你将需要一个新的CE版本来打开这个文件"
 
 #: frmstructurecompareunit.rsspsnoerror
@@ -4307,7 +4307,7 @@ msgid "Cancel"
 msgstr "取消"
 
 #: mainunit.rsceerror
-msgid "CE Error:"
+msgid "TRC Error:"
 msgstr "CE错误:"
 
 #: mainunit.rschangevalue
@@ -4634,8 +4634,8 @@ msgid "This button will try to cancel the current scan. Click twice to force an 
 msgstr "将取消当前的扫描. 点击两次强制退出"
 
 #: mainunit.rsthislistishuge
-msgid "This list is huge and deleting multiple items will require CE to traverse the whole list and can take a while. Are you sure?"
-msgstr "列表数据较多, 删除多项列表数据需要 CE 遍历整个列表并花费一些时间. 你确定吗?"
+msgid "This list is huge and deleting multiple items will require TRC to traverse the whole list and can take a while. Are you sure?"
+msgstr "列表数据较多, 删除多项列表数据需要 TRC 遍历整个列表并花费一些时间. 你确定吗?"
 
 #: mainunit.rstrytutorial
 msgid "Do you want to try out the tutorial?"
@@ -4662,8 +4662,8 @@ msgid " was clicked at positon "
 msgstr " 在位置单击 "
 
 #: mainunit.rswhatareyousayingyouregoingtocontinueusingceillegal
-msgid "WHAT!!! Are you saying you're going to continue using CE ILLEGALLY??? If you say yes, i'm going to mail the cops to get you and send you to jail!!!"
-msgstr "什么!!! 你说你打算继续非法使用 CE ??? 我会给警察发封邮件让他们把你送去坐牢!!!"
+msgid "WHAT!!! Are you saying you're going to continue using TRC ILLEGALLY??? If you say yes, i'm going to mail the cops to get you and send you to jail!!!"
+msgstr "什么!!! 你说你打算继续非法使用 TRC ??? 我会给警察发封邮件让他们把你送去坐牢!!!"
 
 #: mainunit.rswhatdoyouwantthegroupnametobe
 msgid "What do you want the groupname to be?"
@@ -4757,8 +4757,8 @@ msgid "Disable cheat"
 msgstr "停用金手指"
 
 #: mainunit.strdontbother
-msgid "Don't even bother. TRCEngine uses the main thread to receive messages when the scan is done, freeze it and CE will crash!"
-msgstr "不要动它. TRCEngine 扫描完毕时使用主线程接收消息, 锁定它会使 CE 崩溃!"
+msgid "Don't even bother. TRCEngine uses the main thread to receive messages when the scan is done, freeze it and TRC will crash!"
+msgstr "不要动它. TRCEngine 扫描完毕时使用主线程接收消息, 锁定它会使 TRC 崩溃!"
 
 #: mainunit.strenablecheat
 msgid "Enable cheat"
@@ -5301,7 +5301,7 @@ msgstr "请指定新的符号搜索路径 (使用 ; 分隔路径)"
 
 #: memorybrowserformunit.rspleasetargetanotherprocess
 msgid "Start another version of TRCEngine and attach to that instead"
-msgstr "启动另一个版本的CE,并用其替代附加"
+msgstr "启动另一个版本的TRC,并用其替代附加"
 
 #: memorybrowserformunit.rspleasetargetaprocessfirst
 msgid "Please target a process first"
@@ -5625,8 +5625,8 @@ msgid "The region at %s was partially or completely unreadable"
 msgstr "%s 区域部分或完全无法读取"
 
 #: opensave.rstheversionofisincompatiblewiththisceversion
-msgid "The version of %s is incompatible with this CE version"
-msgstr "%s 版本与当前 CE 版本不兼容"
+msgid "The version of %s is incompatible with this TRC version"
+msgstr "%s 版本与当前 TRC 版本不兼容"
 
 #: opensave.rsthisisnotavalidcheattable
 msgid "This is not a valid cheat table"
@@ -5654,8 +5654,8 @@ msgid "The file patcher can't be loaded by TRCEngine!"
 msgstr "TRCEngine 无法载入补丁文件!"
 
 #: opensave.strcantloadprotectedfile
-msgid "This trainer is protected from being opened by CE. Now go away!!!"
-msgstr "正在载入的修改器已经 CE 保护, 没必要费劲了!!!"
+msgid "This trainer is protected from being opened by TRC. Now go away!!!"
+msgstr "正在载入的修改器已经 TRC 保护, 没必要费劲了!!!"
 
 #: opensave.strcorrupticon
 msgid "The icon has been corrupted"
@@ -6228,7 +6228,7 @@ msgstr "载入插件错误 %s. GetVersion 函数返回 FALSE"
 
 #: plugin.rserrorloadingthisdllrequiresanewerversionofcetofunc
 msgid "Error loading %s. This dll requires a newer version of ce to function properly"
-msgstr "载入插件错误 %s. 这个 DLL 在当前 CE 中无法正常运行"
+msgstr "载入插件错误 %s. 这个 DLL 在当前 TRC 中无法正常运行"
 
 #: plugin.rsismissingtheceplugin_disablepluginexport
 msgid "%s is missing the CEPlugin_DisablePlugin export"
@@ -6499,8 +6499,8 @@ msgid "Base Address"
 msgstr "基址"
 
 #: pointerscannerfrm.rsceinjectedpointerscan
-msgid "CE Injected Pointerscan"
-msgstr "CE 注入式指针扫描"
+msgid "TRC Injected Pointerscan"
+msgstr "TRC 注入式指针扫描"
 
 #: pointerscannerfrm.rscurrentlevel
 msgid "Current Level"
@@ -7801,7 +7801,7 @@ msgid "TRCEngine settings"
 msgstr "TRCEngine设置"
 
 #: tformsettings.cballocsaddtowatchedregions.caption
-msgid "Automatically add allocated memory by CE as watched regions"
+msgid "Automatically add allocated memory by TRC as watched regions"
 msgstr ""
 
 #: tformsettings.cbalwaysaskforpassword.caption
@@ -7818,8 +7818,8 @@ msgstr "总是强制加载模块"
 
 #: tformsettings.cbalwaysforceload.hint
 msgid ""
-"When enabled CE's internal injectDLL routine will not use loadlibrary in the target at all and always use manual mapping to load the dll\n"
-"(When disabled CE will still use manual mapping when normal dll injection fails)\n"
+"When enabled TRC's internal injectDLL routine will not use loadlibrary in the target at all and always use manual mapping to load the dll\n"
+"(When disabled TRC will still use manual mapping when normal dll injection fails)\n"
 msgstr ""
 
 #: tformsettings.cbalwayssigntable.caption
@@ -7920,7 +7920,7 @@ msgid "Never change memory protection when editing"
 msgstr ""
 
 #: tformsettings.cbneverchangeprotection.hint
-msgid "When enabled CE will never call \"VirtualProtectEx\" before it changes memory. This means that read-only memory can not be changed then.  (code is usually read only)"
+msgid "When enabled TRC will never call \"VirtualProtectEx\" before it changes memory. This means that read-only memory can not be changed then.  (code is usually read only)"
 msgstr ""
 
 #: tformsettings.cboldpointeraddmethod.caption
@@ -8031,7 +8031,7 @@ msgid "Enable write logging by default"
 msgstr "默认启用写入日志"
 
 #: tformsettings.cbwriteloggingon.hint
-msgid "When enabled CE will record writes done by the user and allows the user to undo those changes"
+msgid "When enabled TRC will record writes done by the user and allows the user to undo those changes"
 msgstr "当启用后,CE将记录用户已写入完成的记录并允许用户取消这些更改"
 
 #: tformsettings.cgalltypes.caption
@@ -8120,7 +8120,7 @@ msgid "Extra"
 msgstr "其他"
 
 #: tformsettings.gbunexpectedexceptionhandling.caption
-msgid "When CE starts default behaviour for unexpected breakpoints"
+msgid "When TRC starts default behaviour for unexpected breakpoints"
 msgstr ""
 
 #: tformsettings.generalsettings.caption
@@ -8137,8 +8137,8 @@ msgid "Debugger interface config"
 msgstr "调试器界面配置"
 
 #: tformsettings.groupbox3.caption
-msgid "Use the following CE Kernel routines instead of the original windows version"
-msgstr "更改 CE 工作方式以适应早期版本的Windows"
+msgid "Use the following TRC Kernel routines instead of the original windows version"
+msgstr "更改 TRC 工作方式以适应早期版本的Windows"
 
 #: tformsettings.groupbox4.caption
 msgid "Prefered breakpoint method"
@@ -8727,7 +8727,7 @@ msgid "Not"
 msgstr "非"
 
 #: tmainform.cbnot.hint
-msgid "When checked CE will find everything EXCEPT the value/range you've given"
+msgid "When checked TRC will find everything EXCEPT the value/range you've given"
 msgstr "勾选后CE将会在查找时排除你给出的数值/范围"
 
 #: tmainform.cbpausewhilescanning.caption

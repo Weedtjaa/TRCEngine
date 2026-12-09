@@ -197,7 +197,7 @@ msgid "Add user"
 msgstr ""
 
 #: miCESHARETopMenuItem.Caption
-msgid "CE Share"
+msgid "TRC Share"
 msgstr ""
 
 #: miCheckForCheats.Caption

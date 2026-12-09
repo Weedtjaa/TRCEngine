@@ -2807,7 +2807,7 @@ resourcestring
   rsAssemblerError = 'Assembler error';
   rsOffsetTooBig = 'This instruction can not be assembled because the distance between the current address and addressed address is too big. Try placing the address in a register first and use that';
   rsInvalidValueFor32Bit = 'The value provided can not be encoded in a 32-bit field';
-  rsInvalid64BitValueFor32BitField = 'The value %.16x can not be encoded using a 32-bit signed value. But if you meant %.16x then that''s ok and you should have provided it like that in the first place.  Is it ok to change it to this?'#13#10'(This is the only time asked and will be remembered until you restart CE)';
+  rsInvalid64BitValueFor32BitField = 'The value %.16x can not be encoded using a 32-bit signed value. But if you meant %.16x then that''s ok and you should have provided it like that in the first place.  Is it ok to change it to this?'#13#10'(This is the only time asked and will be remembered until you restart TRC)';
 
 var
   ExtraAssemblers: array of TAssemblerEvent;

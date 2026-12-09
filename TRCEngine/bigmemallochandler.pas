@@ -35,7 +35,7 @@ resourcestring
   rsAllocError = 'VirtualAlloc failed to allocate %d bytes. You probably don''t have enough system '
     +'memory free. Either install more RAM, or increase the maximum allowed '
     +'paging size';
-  rsCEPointerscanMemoryManager = 'CE Pointerscan memory manager';
+  rsCEPointerscanMemoryManager = 'TRC Pointerscan memory manager';
   rsBMAVirtualAllocFailedYouProbablyDontHaveEnoughtVirtualMemoryFreeEtc = 'VirtualAlloc failed. You probably don''t have enough virtual memory free. Use the 64-bit version instead';
 
 constructor TBigMemoryAllocHandler.create;

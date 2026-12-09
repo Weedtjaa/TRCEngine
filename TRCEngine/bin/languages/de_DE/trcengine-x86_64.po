@@ -422,13 +422,13 @@ msgid ""
 "The value %.16x can not be encoded using a 32-bit signed value. But if you "
 "meant %.16x then that's ok and you should have provided it like that in the "
 "first place.  Is it ok to change it to this?\n"
-"(This is the only time asked and will be remembered until you restart CE)\n"
+"(This is the only time asked and will be remembered until you restart TRC)\n"
 msgstr ""
 "Der Wert %.16x kann nicht mit einem 32-Bit-signiertem Wert kodiert werden. Aber "
 "wenn du %.16x meinst, dann ist das in Ordnung und du hättest es von vornherein "
 "so angeben sollen.  Ist es in Ordnung, ihn so zu ändern?\n"
 "(Dies ist das einzige Mal, dass ich gefragt werde, und es wird gespeichert, bis "
-"du CE neu startest)\n"
+"du TRC neu startest)\n"
 
 #: assemblerunit.rsinvalidaddress
 msgctxt "assemblerunit.rsinvalidaddress"
@@ -773,8 +773,8 @@ msgstr ""
 "Speicher frei. Verwende stattdessen die 64-Bit-Version"
 
 #: bigmemallochandler.rscepointerscanmemorymanager
-msgid "CE Pointerscan memory manager"
-msgstr "CE Zeigerscan Speicherverwalter"
+msgid "TRC Pointerscan memory manager"
+msgstr "TRC Zeigerscan Speicherverwalter"
 
 #: byteinterpreter.rsbibyte
 msgid "(byte)"
@@ -1087,10 +1087,10 @@ msgstr ""
 
 #: cefuncproc.rsthiscantakesometime
 msgid ""
-"This can take some time if you are missing the PDB's and CE will look frozen. "
+"This can take some time if you are missing the PDB's and TRC will look frozen. "
 "Are you sure?"
 msgstr ""
-"Dies kann einige Zeit dauern, wenn die PDBs fehlen und CE eingefroren aussieht. "
+"Dies kann einige Zeit dauern, wenn die PDBs fehlen und TRC eingefroren aussieht. "
 "Bist du dir sicher?"
 
 #: cefuncproc.rsunknownerrorduringinjection
@@ -3162,7 +3162,7 @@ msgid " ARCHIVE:"
 msgstr " ARCHIV:"
 
 #: frmexetrainergeneratorunit.rscetrainermaker
-msgid "CE trainer maker"
+msgid "TRC trainer maker"
 msgstr "CE-Trainerhersteller"
 
 #: frmexetrainergeneratorunit.rsdecompressor
@@ -4041,7 +4041,7 @@ msgid "Lock"
 msgstr "Sperren"
 
 #: frmstructurecompareunit.rsspsneednewce
-msgid "You'll need a newer CE version to open this file"
+msgid "You'll need a newer TRC version to open this file"
 msgstr "Du benötigst eine neuere CE-Version, um diese Datei zu öffnen"
 
 #: frmstructurecompareunit.rsspsnoerror
@@ -5059,7 +5059,7 @@ msgid "Cancel"
 msgstr "Abbrechen"
 
 #: mainunit.rsceerror
-msgid "CE Error:"
+msgid "TRC Error:"
 msgstr "CE-Fehler:"
 
 #: mainunit.rschangevalue
@@ -5471,10 +5471,10 @@ msgstr ""
 
 #: mainunit.rsthislistishuge
 msgid ""
-"This list is huge and deleting multiple items will require CE to traverse the "
+"This list is huge and deleting multiple items will require TRC to traverse the "
 "whole list and can take a while. Are you sure?"
 msgstr ""
-"Diese Liste ist groß und löscht mehrere items zwingt CE dazu die ganze Liste zu "
+"Diese Liste ist groß und löscht mehrere items zwingt TRC dazu die ganze Liste zu "
 "überqueren. Bist du dir sicher?"
 
 #: mainunit.rstrytutorial
@@ -5612,10 +5612,10 @@ msgstr "Cheat deaktivieren"
 #: mainunit.strdontbother
 msgid ""
 "Don't even bother. TRCEngine uses the main thread to receive messages when "
-"the scan is done, freeze it and CE will crash!"
+"the scan is done, freeze it and TRC will crash!"
 msgstr ""
 "Mach dir keine Mühe. TRCEngine benutzt den Hauptthread um Nachrichten zu "
-"erhalten wenn der Scan fertig ist, friere es ein und CE wird abstürzen!"
+"erhalten wenn der Scan fertig ist, friere es ein und TRC wird abstürzen!"
 
 #: mainunit.strenablecheat
 msgid "Enable Cheat"
@@ -7568,7 +7568,7 @@ msgid "Base Address"
 msgstr "Basisadresse"
 
 #: pointerscannerfrm.rsceinjectedpointerscan
-msgid "CE Injected Pointerscan"
+msgid "TRC Injected Pointerscan"
 msgstr "CE-injizierter Zeigerscan"
 
 #: pointerscannerfrm.rscurrentlevel
@@ -8990,10 +8990,10 @@ msgstr "Patreon"
 #: tabout.button2.hint
 msgid ""
 "If you like TRCEngine and want to contribute something to the development, "
-"join CE's Patreon"
+"join TRC's Patreon"
 msgstr ""
 "Wenn du TRCEngine magst und etwas zur Entwicklung beitragen willst, werde "
-"Mitglied bei CE's Patreon"
+"Mitglied bei TRC's Patreon"
 
 #: tabout.caption
 msgid "About TRCEngine"
@@ -10181,9 +10181,9 @@ msgstr "4 Bytes"
 
 #: tformsettings.cballocsaddtowatchedregions.caption
 msgctxt "tformsettings.cballocsaddtowatchedregions.caption"
-msgid "Automatically add allocated memory by CE as watched regions"
+msgid "Automatically add allocated memory by TRC as watched regions"
 msgstr ""
-"Automatisches Hinzufügen von zugewiesenem Speicher durch CE als überwachte "
+"Automatisches Hinzufügen von zugewiesenem Speicher durch TRC als überwachte "
 "Regionen"
 
 #: tformsettings.cballqword.caption
@@ -10215,15 +10215,15 @@ msgstr "Module immer zwangsbeladen"
 
 #: tformsettings.cbalwaysforceload.hint
 msgid ""
-"When enabled CE's internal injectDLL routine will not use loadlibrary in the "
+"When enabled TRC's internal injectDLL routine will not use loadlibrary in the "
 "target at all and always use manual mapping to load the dll\n"
-"(When disabled CE will still use manual mapping when normal dll injection "
+"(When disabled TRC will still use manual mapping when normal dll injection "
 "fails)\n"
 msgstr ""
 "Wenn diese Option aktiviert ist, wird die CE-interne injectDLL-Routine "
 "loadlibrary im Ziel überhaupt nicht verwenden und immer manuelles Mapping zum "
 "Laden der DLL verwenden.\n"
-"(Wenn deaktiviert, wird CE immer noch manuelles Mapping verwenden, wenn die "
+"(Wenn deaktiviert, wird TRC immer noch manuelles Mapping verwenden, wenn die "
 "normale DLL-Injektion fehlschlägt)\n"
 
 #: tformsettings.cbalwayssigntable.caption
@@ -10279,7 +10279,7 @@ msgstr "Verwende globale Debug-Routinen"
 
 #: tformsettings.cbhandlebreakpoints.caption
 msgid "Handle beakpoints not caused by CE"
-msgstr "Nicht durch CE verursachte Haltepunkte behandeln"
+msgstr "Nicht durch TRC verursachte Haltepunkte behandeln"
 
 #: tformsettings.cbhideallwindows.caption
 msgid "Hide some/all windows instead of trying to bring TRCEngine to front"
@@ -10356,11 +10356,11 @@ msgstr "Niemals den Speicherschutz beim Bearbeiten ändern"
 
 #: tformsettings.cbneverchangeprotection.hint
 msgid ""
-"When enabled CE will never call \"VirtualProtectEx\" before it changes memory. "
+"When enabled TRC will never call \"VirtualProtectEx\" before it changes memory. "
 "This means that read-only memory can not be changed then.  (code is usually "
 "read only)"
 msgstr ""
-"Wenn diese Funktion aktiviert ist, wird CE niemals \"VirtualProtectEx\" "
+"Wenn diese Funktion aktiviert ist, wird TRC niemals \"VirtualProtectEx\" "
 "aufrufen, bevor es den Speicher verändert. Dies bedeutet, dass "
 "schreibgeschützter Speicher dann nicht geändert werden kann.  (Code ist "
 "normalerweise schreibgeschützt)"
@@ -10507,10 +10507,10 @@ msgstr "Schreibprotokollierung standardmäßig einschalten"
 
 #: tformsettings.cbwriteloggingon.hint
 msgid ""
-"When enabled CE will record writes done by the user and allows the user to undo "
+"When enabled TRC will record writes done by the user and allows the user to undo "
 "those changes"
 msgstr ""
-"Wenn diese Funktion aktiviert ist, zeichnet CE die vom Benutzer vorgenommenen "
+"Wenn diese Funktion aktiviert ist, zeichnet TRC die vom Benutzer vorgenommenen "
 "Schreibvorgänge auf und ermöglicht es dem Benutzer, diese Änderungen rückgängig "
 "zu machen"
 
@@ -10645,8 +10645,8 @@ msgid "Debugger method"
 msgstr "Debugger-Methode"
 
 #: tformsettings.gbunexpectedexceptionhandling.caption
-msgid "When CE starts default behaviour for unexpected breakpoints"
-msgstr "Wenn CE Standardverhalten für unerwartete Haltepunkte startet"
+msgid "When TRC starts default behaviour for unexpected breakpoints"
+msgstr "Wenn TRC Standardverhalten für unerwartete Haltepunkte startet"
 
 #: tformsettings.generalsettings.caption
 msgctxt "tformsettings.generalsettings.caption"
@@ -10663,7 +10663,7 @@ msgstr "Debugger-Schnittstellenkonfiguration"
 
 #: tformsettings.groupbox3.caption
 msgid ""
-"Use the following CE Kernel routines instead of the original windows version"
+"Use the following TRC Kernel routines instead of the original windows version"
 msgstr ""
 "Verwende die folgenden CE-Kernel-Routinen anstelle der ursprünglichen Windows-"
 "Version"
@@ -11430,7 +11430,7 @@ msgid "5 byte JMP"
 msgstr "5 Byte JMP"
 
 #: tfrmautoinject.micalllua.caption
-msgid "Call CE lua function"
+msgid "Call TRC lua function"
 msgstr "CE-Lua-Funktionsaufruf"
 
 #: tfrmautoinject.micopy.caption
@@ -11501,7 +11501,7 @@ msgstr "&Rückgängig"
 
 #: tfrmautoinject.opendialog1.title
 msgctxt "tfrmautoinject.opendialog1.title"
-msgid "Open CE assembly file"
+msgid "Open TRC assembly file"
 msgstr "CE-Assembly-Datei öffnen"
 
 #: tfrmautoinject.save1.caption
@@ -11516,7 +11516,7 @@ msgstr "Speichern unter..."
 
 #: tfrmautoinject.savedialog1.title
 msgctxt "tfrmautoinject.savedialog1.title"
-msgid "Open CE assembly file"
+msgid "Open TRC assembly file"
 msgstr "CE-Assembly-Datei öffnen"
 
 #: tfrmautoinject.syntaxhighlighting1.caption
@@ -16998,10 +16998,10 @@ msgstr "Daten später verarbeiten"
 
 #: tfrmultimap2.rblogtofolder.hint
 msgid ""
-"CE will write the results to disk as quickly as possible but won't process it "
+"TRC will write the results to disk as quickly as possible but won't process it "
 "until the recording is stopped, or a filter function is being used."
 msgstr ""
-"CE schreibt die Ergebnisse so schnell wie möglich auf die Festplatte, "
+"TRC schreibt die Ergebnisse so schnell wie möglich auf die Festplatte, "
 "verarbeitet sie aber erst, wenn die Aufzeichnung gestoppt wird oder eine "
 "Filterfunktion verwendet wird."
 
@@ -17482,9 +17482,9 @@ msgid "Not"
 msgstr "Nicht"
 
 #: tmainform.cbnot.hint
-msgid "When checked CE will find everything EXCEPT the value/range you've given"
+msgid "When checked TRC will find everything EXCEPT the value/range you've given"
 msgstr ""
-"Wenn angekreuzt, findet CE alles außer dem von dir angegebenen Wert/Bereich"
+"Wenn angekreuzt, findet TRC alles außer dem von dir angegebenen Wert/Bereich"
 
 #: tmainform.cbpausewhilescanning.caption
 msgid "Pause the game while scanning"
@@ -18965,9 +18965,9 @@ msgstr "Ausnahmecodefilter verwalten"
 
 #: tmemorybrowser.miexceptionregionautoaddallocs.caption
 msgctxt "tmemorybrowser.miexceptionregionautoaddallocs.caption"
-msgid "Automatically add allocated memory by CE as watched regions"
+msgid "Automatically add allocated memory by TRC as watched regions"
 msgstr ""
-"Automatisches Hinzufügen von zugewiesenem Speicher durch CE als überwachte "
+"Automatisches Hinzufügen von zugewiesenem Speicher durch TRC als überwachte "
 "Regionen"
 
 #: tmemorybrowser.miexceptionregionmanagelist.caption

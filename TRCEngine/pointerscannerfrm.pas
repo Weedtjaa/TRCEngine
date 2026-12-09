@@ -464,7 +464,7 @@ resourcestring
   rsPSFindByAddressPart1 = 'Find by address requires an address. "';
   rsPSFindByAddressPart2 = '" is not a valid address';
   rsAreYouSureYouWishYouForceADisconnect = 'Are you sure you wish you force a disconnect. The current paths will be lost';
-  rsCEInjectedPointerscan = 'CE Injected Pointerscan';
+  rsCEInjectedPointerscan = 'TRC Injected Pointerscan';
 
 //----------------------- scanner info --------------------------
 //----------------------- staticscanner -------------------------

@@ -1372,7 +1372,7 @@ object MainForm: TMainForm
           AnchorSideTop.Side = asrBottom
           Left = 0
           Height = 19
-          Hint = 'When checked CE will find everything EXCEPT the value/range you''ve given'
+          Hint = 'When checked TRC will find everything EXCEPT the value/range you''ve given'
           Top = 38
           Width = 40
           Caption = 'Not'

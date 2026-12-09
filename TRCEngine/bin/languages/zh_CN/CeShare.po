@@ -200,8 +200,8 @@ msgid "Add user"
 msgstr "添加用户"
 
 #: miCESHARETopMenuItem.Caption
-msgid "CE Share"
-msgstr "CE 分享"
+msgid "TRC Share"
+msgstr "TRC 分享"
 
 #: miCheckForCheats.Caption
 msgid "Check for mods/cheats for current process"
