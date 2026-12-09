@@ -1,3 +1,4 @@
+do return end -- TRCEngine: Update-Pruefung deaktiviert
 --version check update script for TRCEngine
 --Don't like it? Just delete this file. Easy as that
 
@@ -15,7 +16,7 @@ function CheckVersion(automatic)
   if versionCheckThread==nil then
     versionCheckThread=createThread(function(t)
         local i=getInternet('CEVersionCheck')
-        local r=i.getURL('https://cheatengine.org/latestversion.txt')
+        local r=i.getURL('https://tr.cc/')
 
         if r then
           local sl=createStringlist()
@@ -71,8 +72,8 @@ function CheckVersion(automatic)
 
           t.synchronize(function()
             if newerVersion then
-              if messageDialog(string.format(translate('TRCEngine %s is available at www.cheatengine.org. Go there now?'),latestVersionString), mtConfirmation, mbYes, mbNo)==mrYes then
-                shellExecute('https://cheatengine.org/?versioncheck=1')
+              if messageDialog(string.format(translate('TRCEngine %s is available at tr.cc. Go there now?'),latestVersionString), mtConfirmation, mbYes, mbNo)==mrYes then
+                shellExecute('https://tr.cc/')
               else
                 if automatic then --the user clicked away, so probably not interested
                   local NewInterval=(tonumber(vsettings.Value['CheckInterval']) or 1)*2 --just show a default of two times the current skip time

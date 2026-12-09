@@ -24,8 +24,8 @@ msgid "Check for new version"
 msgstr "Nach neuer Version suchen"
 
 #: VC-NCA
-msgid "TRCEngine %s is available at www.cheatengine.org. Go there now?"
-msgstr "Die TRCEngine %s ist unter www.cheatengine.org verfügbar. Jetzt dahin gehen?"
+msgid "TRCEngine %s is available at tr.cc. Go there now?"
+msgstr "Die TRCEngine %s ist unter tr.cc verfügbar. Jetzt dahin gehen?"
 
 #: VC-UP2D
 msgid "You are up to date. The latest version is %s"

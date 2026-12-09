@@ -25,8 +25,8 @@ msgid "Check for new version"
 msgstr "检查新版本"
 
 #: VC-NCA
-msgid "TRCEngine %s is available at www.cheatengine.org. Go there now?"
-msgstr "TRCEngine %s 可在 www.cheatengine.org 下载，现在前往？"
+msgid "TRCEngine %s is available at tr.cc. Go there now?"
+msgstr "TRCEngine %s 可在 tr.cc 下载，现在前往？"
 
 #: VC-UP2D
 msgid "You are up to date. The latest version is %s"

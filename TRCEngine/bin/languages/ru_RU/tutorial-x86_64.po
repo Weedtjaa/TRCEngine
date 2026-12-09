@@ -303,8 +303,8 @@ msgid "More information like videos for this step and written tutorials"
 msgstr "Дополнительная информация, например, видеоролики по этому шагу или письменные руководства"
 
 #: unit1.rsfirststeptoohardbettergiveupnow
-msgid "First step too hard? Go to forum.cheatengine.org, then click on \"Tutorials\" for helpful guides!"
-msgstr "Первый шаг слишком сложен? Зайдите на forum.cheatengine.org в раздел «TRCEngine Tutorials», где вы можете найти много полезных руководств!"
+msgid "First step too hard? Go to tr.cc, then click on \"Tutorials\" for helpful guides!"
+msgstr "Первый шаг слишком сложен? Зайдите на tr.cc в раздел «TRCEngine Tutorials», где вы можете найти много полезных руководств!"
 
 #: unit1.rstutorial1
 msgid ""
@@ -321,7 +321,7 @@ msgid ""
 "\n"
 "Click the \"Next\" button below to continue, or fill in the password and click the \"OK\" button to proceed to that step.)\n"
 "\n"
-"If you're having problems, simply head over to forum.cheatengine.org, then click on \"Tutorials\" to view beginner-friendly guides!\n"
+"If you're having problems, simply head over to tr.cc, then click on \"Tutorials\" to view beginner-friendly guides!\n"
 msgstr ""
 "Добро пожаловать в учебное руководство TRCEngine\n"
 "\n"
@@ -336,7 +336,7 @@ msgstr ""
 "\n"
 "Нажмите на кнопку «Дальше» для продолжения или укажите пароль и нажмите «Подтвердить», чтобы приступить к определённому шагу.\n"
 "\n"
-"Если у вас возникли проблемы, просто зайдите на forum.cheatengine.org в раздел «TRCEngine Tutorials», для просмотра руководств, ориентированных на новичков!\n"
+"Если у вас возникли проблемы, просто зайдите на tr.cc в раздел «TRCEngine Tutorials», для просмотра руководств, ориентированных на новичков!\n"
 
 #: unit10.rsdead
 msgid "DEAD"
@@ -368,9 +368,9 @@ msgid "This player is already dead. Restart the game"
 msgstr "Этот игрок уже мёртв. Перезапустите игру"
 
 #: unit10.rstryagain10
-msgid "Can't figure out how to do this? Don't worry. Try asking in the forum at cheatengine.org or perhaps someone already explained it better there. Are you sure you want to quit?"
+msgid "Can't figure out how to do this? Don't worry. Try asking in the forum at tr.cc or perhaps someone already explained it better there. Are you sure you want to quit?"
 msgstr ""
-"Не можете разобраться? Не беспокойтесь, попробуйте спросить об этом на форуме cheatengine.org или, возможно, там уже кто-то это подробно объяснил.\n"
+"Не можете разобраться? Не беспокойтесь, попробуйте спросить об этом на форуме tr.cc или, возможно, там уже кто-то это подробно объяснил.\n"
 "Вы уверены, что хотите выйти?"
 
 #: unit10.rstutorialstep9
@@ -728,7 +728,7 @@ msgid ""
 "\n"
 "\n"
 "extra:\n"
-"You could also use the pointer scanner to find the pointer to this address. https://cheatengine.org/help/pointer-scan.htm\n"
+"You could also use the pointer scanner to find the pointer to this address. https://tr.cc/"
 msgstr ""
 "В предыдущем шаге мы научились замораживать значение динамического адреса при помощи подмены кода, но тот метод не позволяет изменять само значение адреса когда захотим.\n"
 "Вот почему есть указатели:\n"
@@ -762,7 +762,7 @@ msgstr ""
 "\n"
 "\n"
 "Дополнение:\n"
-"Вы также можете воспользоваться сканером указателей, чтобы найти указатель на этот адрес. https://cheatengine.org/help/pointer-scan.htm\n"
+"Вы также можете воспользоваться сканером указателей, чтобы найти указатель на этот адрес. https://tr.cc/"
 
 #: unit7.rswelldoneyouscrewedupthetutorial
 msgctxt "unit7.rswelldoneyouscrewedupthetutorial"

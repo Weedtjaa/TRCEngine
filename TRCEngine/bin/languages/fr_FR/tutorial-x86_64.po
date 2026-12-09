@@ -419,7 +419,7 @@ msgid "This player is already dead. Restart the game"
 msgstr "Ce joueur est déjà mort. Redémarrez le jeu"
 
 #: unit10.rstryagain10
-msgid "Can't figure out how to do this? Don't worry. Try asking in the forum at cheatengine.org or perhaps someone already explained it better there. Are you sure you want to quit?"
+msgid "Can't figure out how to do this? Don't worry. Try asking in the forum at tr.cc or perhaps someone already explained it better there. Are you sure you want to quit?"
 msgstr "Vous ne parvenez pas à faire ça ? Ne vous inquiétez pas. N'hésitez pas à regarder les vidéos de la chaîne Monologix sur Youtube pour vous aider. Êtes-vous sûr de vouloir quitter ?"
 
 #: unit10.rstutorialstep9

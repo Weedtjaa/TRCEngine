@@ -343,8 +343,8 @@ msgid "More information like videos for this step and written tutorials"
 msgstr "更多資訊。例如此步驟的文字解說或影片流程"
 
 #: unit1.rsfirststeptoohardbettergiveupnow
-msgid "First step too hard? Go to forum.cheatengine.org, then click on \"Tutorials\" for helpful guides!"
-msgstr "第一步驟太難了嗎？前往 forum.cheatengine.org，然後點擊 Tutorials (教學) 來查看指南！"
+msgid "First step too hard? Go to tr.cc, then click on \"Tutorials\" for helpful guides!"
+msgstr "第一步驟太難了嗎？前往 tr.cc，然後點擊 Tutorials (教學) 來查看指南！"
 
 #: unit1.rstutorial1
 msgid ""
@@ -361,7 +361,7 @@ msgid ""
 "\n"
 "Click the \"Next\" button below to continue, or fill in the password and click the \"OK\" button to proceed to that step.)\n"
 "\n"
-"If you're having problems, simply head over to forum.cheatengine.org, then click on \"Tutorials\" to view beginner-friendly guides!\n"
+"If you're having problems, simply head over to tr.cc, then click on \"Tutorials\" to view beginner-friendly guides!\n"
 msgstr ""
 "歡迎來到 TRCEngine 的教學 (v3.4)\n"
 "\n"
@@ -376,7 +376,7 @@ msgstr ""
 "\n"
 "點擊下方的 \"下一步\" 以繼續。或是填入密碼，然後點擊 \"OK\" 來跳到該步驟。\n"
 "\n"
-"如果您仍有問題，前往 forum.cheatengine.org，然後點擊 Tutorials (教學) 來查看新手友善指南！\n"
+"如果您仍有問題，前往 tr.cc，然後點擊 Tutorials (教學) 來查看新手友善指南！\n"
 
 #: unit10.rsdead
 msgid "DEAD"
@@ -408,8 +408,8 @@ msgid "This player is already dead. Restart the game"
 msgstr "這位玩家已經死了。請重新開始遊戲"
 
 #: unit10.rstryagain10
-msgid "Can't figure out how to do this? Don't worry. Try asking in the forum at cheatengine.org or perhaps someone already explained it better there. Are you sure you want to quit?"
-msgstr "不知道要怎麼做嗎？別擔心，您可以在 cheatengine.org 的論壇中尋找答案或是發問。您確定要退出嗎？"
+msgid "Can't figure out how to do this? Don't worry. Try asking in the forum at tr.cc or perhaps someone already explained it better there. Are you sure you want to quit?"
+msgstr "不知道要怎麼做嗎？別擔心，您可以在 tr.cc 的論壇中尋找答案或是發問。您確定要退出嗎？"
 
 #: unit10.rstutorialstep9
 msgid ""
