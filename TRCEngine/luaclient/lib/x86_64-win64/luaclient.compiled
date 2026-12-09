@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="C:\lazarus\fpc\3.2.2\bin\x86_64-win64\fpc.exe" Date="1420791944"/>
+  <Params Value=" -Twin64 -Px86_64 -MObjFPC -Scghi -WR -O3 -OoREGVAR -Xs -l -vewnhibq -FiC:\Users\vikto\Desktop\TRCEngine\src\TRCEngine\luaclient\lib\x86_64-win64 -FuC:\Users\vikto\Desktop\TRCEngine\src\TRCEngine\luaclient\ -FUC:\Users\vikto\Desktop\TRCEngine\src\TRCEngine\luaclient\lib\x86_64-win64\ -FEC:\Users\vikto\Desktop\TRCEngine\src\TRCEngine\bin\ -oC:\Users\vikto\Desktop\TRCEngine\src\TRCEngine\bin\luaclient-x86_64.dll luaclient.lpr"/>
+</CONFIG>

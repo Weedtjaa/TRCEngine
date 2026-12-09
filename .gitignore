@@ -63,3 +63,9 @@ TRCEngine/MonoDataCollector/MonoDataCollector/x64/Release/MonoData.941726A9.tlog
 *.vsidx
 *.lpi
 TRCEngine/MonoDataCollector/MonoDataCollector/MonoDataCollector.vcxproj
+
+# build output
+**/Release/
+**/x64/
+**/obj/
+*.pdb
