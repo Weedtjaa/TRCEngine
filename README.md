@@ -6,12 +6,7 @@
 
 TRCEngine is a development environment focused on modding games and applications for personal use.
 
-Website: https://tr.cc/
-
-## Credits
-
-TRCEngine is based on the open-source [Cheat Engine](https://github.com/cheat-engine/cheat-engine) by Eric Heijnen (Dark Byte) and contributors.
-
+Website: trcheats.cc
 
 ## Basic Build Instructions
 
