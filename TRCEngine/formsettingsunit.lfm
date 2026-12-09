@@ -580,7 +580,7 @@ object formSettings: TformSettings
             AnchorSideTop.Side = asrBottom
             Left = 0
             Height = 19
-            Hint = 'When enabled TRC''''s internal injectDLL routine will not use loadlibrary in the target at all and always use manual mapping to load the dll'#13#10'(When disabled TRC will still use manual mapping when normal dll injection fails)'
+            Hint = 'When enabled TRC''s internal injectDLL routine will not use loadlibrary in the target at all and always use manual mapping to load the dll'#13#10'(When disabled TRC will still use manual mapping when normal dll injection fails)'
             Top = 396
             Width = 162
             Caption = 'Always force load modules'
