@@ -1,38 +1,16 @@
 <p align="center">
-    <a href="https://github.com/cheat-engine/cheat-engine/raw/master/Cheat%20Engine/images">
-        <img src="https://github.com/cheat-engine/cheat-engine/raw/master/Cheat%20Engine/images/celogo.png" />
-    </a>
+    <img src="trcengine-logo.png" width="160" />
 </p>
 
 <h1 align="center">TRCEngine</h1>
 
 TRCEngine is a development environment focused on modding games and applications for personal use.
 
+Website: https://tr.cc/
 
-# Download
+## Credits
 
-  * **[Latest Version](https://github.com/cheat-engine/cheat-engine/releases/latest)**
-
-[Older versions](https://github.com/cheat-engine/cheat-engine/releases)
-
-
-# Links
-
-  * [Website](https://www.cheatengine.org)
-  * [Forum](https://forum.cheatengine.org)
-  * [Forum (alternate)](https://opencheattables.com/)
-  * [Forum (alternate)](https://fearlessrevolution.com/index.php)
-  * [Wiki](https://wiki.cheatengine.org/index.php?title=Main_Page)
-
-## Social Media
-
-  * [Reddit](https://reddit.com/r/cheatengine)
-  * [Twitter](https://twitter.com/_cheatengine)
-
-## Donate
-
-  * [Patreon](https://www.patreon.com/cheatengine)
-  * [PayPal](https://www.paypal.com/xclick/business=dark_byte%40hotmail.com&no_note=1&tax=0&lc=US)
+TRCEngine is based on the open-source [Cheat Engine](https://github.com/cheat-engine/cheat-engine) by Eric Heijnen (Dark Byte) and contributors.
 
 
 ## Basic Build Instructions
