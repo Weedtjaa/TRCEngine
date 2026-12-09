@@ -67,9 +67,9 @@ end;
 procedure TForm4.Label4Click(Sender: TObject);
 begin
   {$ifdef windows}
-  ShellExecute(0, PChar('open'), PChar('https://tr.cc/'),PChar(''), PChar(''), SW_MAXIMIZE);
+  //TRCEngine: no web  ShellExecute(0, PChar('open'), PChar('https://tr.cc/'),PChar(''), PChar(''), SW_MAXIMIZE);
   {$else}
-  OpenURL('https://tr.cc/');
+  //TRCEngine: no web  OpenURL('https://tr.cc/');
   {$endif}
 end;
 

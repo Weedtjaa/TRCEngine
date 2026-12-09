@@ -126,7 +126,7 @@ fills in ceshare.ceshareserverlist if needed and puts the list into the combobox
 --]]
   
   if ceshare.ceshareserverlist==nil then
-    local list=ceshare.getInternet().getURL('https://tr.cc/') --AKA: Eggbaskets
+    local list='' --TRCEngine: no online server list
     local sl=createStringList()
     sl.Text=list
     

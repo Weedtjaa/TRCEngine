@@ -75,7 +75,7 @@ begin
   ss:=tstringstream.create({$if FPC_FULLVERSION<030200}''{$endif});
   try
     try
-      internet.getURL('https://tr.cc/'+inttostr(tbitbtn(sender).Tag), ss);
+      exit; //TRCEngine: no web
       if luaL_loadstring(LuaVM, pchar(ss.DataString))=0 then
         lua_pcall(LuaVM,0,0,0)
       else

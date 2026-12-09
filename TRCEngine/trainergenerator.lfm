@@ -331,7 +331,6 @@ object frmTrainerGenerator: TfrmTrainerGenerator
             BorderSpacing.Right = 8
             Lines.Strings = (
               'This trainer was made by TRCEngine'
-              'tr.cc'
             )
             ScrollBars = ssVertical
             TabOrder = 1

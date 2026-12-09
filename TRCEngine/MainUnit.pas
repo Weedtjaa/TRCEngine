@@ -3939,8 +3939,11 @@ begin
 end;
 
 procedure TMainForm.miHelpClick(Sender: TObject);
+var i: integer;
 begin
-  miEnableLCLDebug.visible:=miEnableLCLDebug.checked or (ssCtrl in GetKeyShiftState);
+  //TRCEngine: only show About in the Help menu
+  for i:=0 to miHelp.Count-1 do
+    miHelp.Items[i].Visible:=miHelp.Items[i]=miAbout;
 end;
 
 procedure TMainForm.miLuaDocumentationClick(Sender: TObject);
@@ -5899,7 +5902,7 @@ begin
   callhelp := False;
   Result := True;
 
-  wikipath:='https://tr.cc/';
+  wikipath:='';
   wikiurl:='';
 
   if command = HELP_CONTEXT then
@@ -5919,7 +5922,7 @@ begin
       HtmlHelpA(Win32WidgetSet.AppHandle, PChar(cheatenginedir + 'trcengine.chm'), HH_HELP_CONTEXT, Data)
     else
     {$endif}
-      ShellExecute(0,'open',pchar(wikipath+wikiurl),nil,nil,SW_SHOW);
+      ; //TRCEngine: no web help
 
   end;
 
@@ -6291,9 +6294,9 @@ begin
 
   ProcessHandler.ProcessHandle := 0;
 
-  logo.Hint := strClickToGoHome;
+  logo.Hint := '';
 
-  logo.ShowHint := True;
+  logo.ShowHint := False;
 
   newaddress := 0;
 
@@ -7297,11 +7300,7 @@ end;
 procedure TMainForm.LogoClick(Sender: TObject);
 var s: string;
 begin
-  s:=format('https://tr.cc/',[ceversion]);
-  if messagedlg(rsDoYouWantToGoToTheCheatEngineWebsite, mtConfirmation,
-    [mbYes, mbNo], 0) = mrYes then
-    ShellExecute(0, PChar('open'), PChar(s),
-      PChar(''), PChar(''), SW_MAXIMIZE);
+  //TRCEngine: logo does not link anywhere
 
 end;
 
@@ -11137,7 +11136,7 @@ end;
 
 procedure TMainForm.Helpindex1Click(Sender: TObject);
 begin
-  ShellExecute(0,'open','https://tr.cc/',nil,nil,SW_SHOW);
+  //TRCEngine: no web help
 //  Application.HelpContext(1);
 end;
 

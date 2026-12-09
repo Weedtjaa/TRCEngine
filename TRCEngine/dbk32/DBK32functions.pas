@@ -3414,7 +3414,7 @@ begin
                 begin
                   if messagebox(0, PChar(rsDBKBlockedDueToVulnerableDriverBlocklist), pchar(rsDbk32Error), MB_ICONERROR or MB_YESNO)=IDYES then
                   begin
-                    shellexecute(0, 'open', 'https://tr.cc/', nil, nil, sw_show);
+                    ; //TRCEngine: no web
                   end;
                 end
                 else

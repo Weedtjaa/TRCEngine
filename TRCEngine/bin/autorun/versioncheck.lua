@@ -16,7 +16,7 @@ function CheckVersion(automatic)
   if versionCheckThread==nil then
     versionCheckThread=createThread(function(t)
         local i=getInternet('CEVersionCheck')
-        local r=i.getURL('https://tr.cc/')
+        local r=nil
 
         if r then
           local sl=createStringlist()
@@ -72,8 +72,8 @@ function CheckVersion(automatic)
 
           t.synchronize(function()
             if newerVersion then
-              if messageDialog(string.format(translate('TRCEngine %s is available at tr.cc. Go there now?'),latestVersionString), mtConfirmation, mbYes, mbNo)==mrYes then
-                shellExecute('https://tr.cc/')
+              if messageDialog(string.format(translate('TRCEngine %s is available.'),latestVersionString), mtConfirmation, mbYes, mbNo)==mrYes then
+                
               else
                 if automatic then --the user clicked away, so probably not interested
                   local NewInterval=(tonumber(vsettings.Value['CheckInterval']) or 1)*2 --just show a default of two times the current skip time

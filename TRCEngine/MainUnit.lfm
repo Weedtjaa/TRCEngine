@@ -815,7 +815,7 @@ object MainForm: TMainForm
         AnchorSideTop.Control = LogoPanel
         AnchorSideRight.Control = LogoPanel
         AnchorSideRight.Side = asrBottom
-        Cursor = crHandPoint
+        Cursor = crDefault
         Left = 0
         Height = 64
         Top = 0

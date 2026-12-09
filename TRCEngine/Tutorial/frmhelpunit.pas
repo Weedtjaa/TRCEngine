@@ -84,9 +84,9 @@ end;
 procedure TfrmHelp.Image1Click(Sender: TObject);
 begin
   {$ifdef windows}
-  ShellExecute(0, PChar('open'), PChar('https://tr.cc/'+ftutorialtag),PChar(''), PChar(''), SW_SHOW);
+  //TRCEngine: no web  ShellExecute(0, PChar('open'), PChar('https://tr.cc/'+ftutorialtag),PChar(''), PChar(''), SW_SHOW);
   {$else}
-  OpenURL('https://tr.cc/'+ftutorialtag);
+  //TRCEngine: no web  OpenURL('https://tr.cc/'+ftutorialtag);
   {$endif}
 end;
 

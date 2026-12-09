@@ -156,17 +156,17 @@ end;
 
 procedure TAbout.Label4Click(Sender: TObject);
 begin
-  shellexecute(0,'open',pchar('https://www.patreon.com/cheatengine'),nil,nil,sw_maximize);
+  //removed
 end;
 
 procedure TAbout.Label8Click(Sender: TObject);
 begin
-  ShellExecute(0, pchar('open'),pchar('https://tr.cc/'), pchar(''),pchar(''), SW_MAXIMIZE	);
+  //removed
 end;
 
 procedure TAbout.Label9Click(Sender: TObject);
 begin
-  ShellExecute(0, pchar('open'),pchar('https://tr.cc/'), pchar(''),pchar(''), SW_MAXIMIZE	);
+  //removed
 end;
 
 procedure TAbout.Image1MouseDown(Sender: TObject; Button: TMouseButton;

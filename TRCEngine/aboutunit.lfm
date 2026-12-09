@@ -519,6 +519,7 @@ object About: TAbout
       ClientWidth = 87
       TabOrder = 1
       object Panel2: TPanel
+        Visible = False
         Left = 4
         Height = 35
         Top = 4
@@ -530,6 +531,7 @@ object About: TAbout
         ClientWidth = 79
         TabOrder = 0
         object Button2: TButton
+      Visible = False
           AnchorSideLeft.Control = Panel2
           AnchorSideTop.Control = Panel2
           Left = 6
@@ -708,6 +710,7 @@ object About: TAbout
       ClientWidth = 80
       TabOrder = 3
       object Label8: TLabel
+      Visible = False
         AnchorSideLeft.Control = Panel4
         AnchorSideTop.Control = Panel4
         Cursor = crHandPoint
@@ -723,6 +726,7 @@ object About: TAbout
         OnClick = Label8Click
       end
       object Label9: TLabel
+      Visible = False
         AnchorSideLeft.Control = Label8
         AnchorSideTop.Control = Label8
         AnchorSideTop.Side = asrBottom
