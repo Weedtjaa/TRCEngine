@@ -42,7 +42,7 @@ TRCEngine es un entorno de desarrollo centrado en la modificación de juegos y a
         * [Lazarus 32bit](https://sourceforge.net/projects/lazarus/files/Lazarus%20Windows%2032%20bits/Lazarus%202.0.10/lazarus-2.0.10-fpc-3.2.0-win32.exe/download)
         * [cross-x86_64-win64 addon](https://sourceforge.net/projects/lazarus/files/Lazarus%20Windows%2032%20bits/Lazarus%202.0.10/lazarus-2.0.10-fpc-3.2.0-cross-x86_64-win64-win32.exe/download)
       * Los usuarios de Windows de 64 bits pueden hacer lo contrario: descargar e instalar Lazarus 64bit desde [Aquí](https://sourceforge.net/projects/lazarus/files/Lazarus%20Windows%2064%20bits/Lazarus%202.0.10/) (plus "cross-i386-win32" y su complemento si desea desarrollar aplicaciones de 32 bits)
-  2. Ejecute Lazarus y haga clic en `Project->Open Project`. Selecciona `cheatengine.lpi` de la carpeta `TRCEngine` como proyecto.
+  2. Ejecute Lazarus y haga clic en `Project->Open Project`. Selecciona `trcengine.lpi` de la carpeta `TRCEngine` como proyecto.
   3. Click en `Run->Build` o presiona <kbd>SHIFT+F9</kbd>.
       * También puede hacer clic `Run->Compile many Modes` (consejo: seleccione los primeros tres modos de compilación)
       * Si desea ejecutar o depurar desde el IDE en Windows, deberá ejecutar Lazarus como administrador.

@@ -15,7 +15,7 @@ TRCEngine/macsrc
 *.ppu
 *.rsj
 TRCEngine/cheatengine.lps
-TRCEngine/cheatengine.res
+TRCEngine/trcengine.res
 TRCEngine/MonoDataCollector/.vs/MonoDataCollector/v17/.suo
 TRCEngine/MonoDataCollector/.vs/MonoDataCollector/v17/Browse.VC.db
 TRCEngine/MonoDataCollector/.vs/MonoDataCollector/v17/Browse.VC.db-shm

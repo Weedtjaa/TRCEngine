@@ -51,7 +51,7 @@ build_script:
 after_build:
   # zip the build archive
   - tree /F "TRCEngine\bin"
-  - 7z a Cheat-Engine-%APPVEYOR_REPO_COMMIT%.zip "TRCEngine\bin"
+  - 7z a TRCEngine-%APPVEYOR_REPO_COMMIT%.zip "TRCEngine\bin"
 
 #---------------------------------#
 #       tests configuration       #
@@ -66,8 +66,8 @@ test: off
 
 #specify artifacts to upload
 artifacts:
-  - path: Cheat-Engine-%APPVEYOR_REPO_COMMIT%.zip
-    name: Cheat-Engine-%APPVEYOR_REPO_COMMIT%  
+  - path: TRCEngine-%APPVEYOR_REPO_COMMIT%.zip
+    name: TRCEngine-%APPVEYOR_REPO_COMMIT%  
 
 #---------------------------------#
 #     deployment configuration    #
