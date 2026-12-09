@@ -1153,7 +1153,7 @@ msgid "The ultimap service couldn't get opened and also couldn't get created.  (
 msgstr "不能打开也不能创建ultimap 服务（没管理员权限？）"
 
 #: dbk32functions.rsyouaremissingthedriver
-msgid "You are missing the driver. Try reinstalling cheat engine, and try to disable your anti-virus before doing so."
+msgid "You are missing the driver. Try reinstalling TRCEngine, and try to disable your anti-virus before doing so."
 msgstr "你缺少驱动，试着重新安装 TRCEngine，或者安装前禁用杀毒软件。"
 
 #: dbk64secondaryloader.rserrorwhiletryingtoloadthedriveratpart
@@ -1662,7 +1662,7 @@ msgid "bcrypt could not be used"
 msgstr "不能使用 bcrypt"
 
 #: feces.rscheatenginesignaturefiles
-msgid "Cheat engine signature files"
+msgid "TRCEngine signature files"
 msgstr "TRCEngine 签名文件"
 
 #: feces.rscouldnotopenthealgorithmprovider
@@ -1720,7 +1720,7 @@ msgid "Failed to get the signature size"
 msgstr "未能获取签名大小"
 
 #: feces.rsfailedtoloadcheatenginepublickey
-msgid "Failed to load cheat engine public key"
+msgid "Failed to load TRCEngine public key"
 msgstr "未能加载TRCEngine公钥"
 
 #: feces.rsfailedtoloadprivatekey
@@ -1748,7 +1748,7 @@ msgid "This table's signature does not contain a SignedHash element"
 msgstr "这个表的签名没有包含 SignedHash 元素"
 
 #: feces.rsselectyourcheatenginesignaturefile
-msgid "Select your cheat engine signature file"
+msgid "Select your TRCEngine signature file"
 msgstr "选择你的 TRCEngine 签名文件"
 
 #: feces.rsthistablehasbeenmodified
@@ -2381,7 +2381,7 @@ msgid "Plugins"
 msgstr "插件"
 
 #: formsettingsunit.rspopuphidecheatengine
-msgid "Popup/Hide cheat engine"
+msgid "Popup/Hide TRCEngine"
 msgstr "弹出/隐藏 TRCEngine"
 
 #: formsettingsunit.rsrequiresdbvm
@@ -4668,7 +4668,7 @@ msgid "Language"
 msgstr "语言"
 
 #: mainunit.rslicenseexpired
-msgid "Your license to use TRCEngine has expired. You can buy a license to use cheat engine for 1 month for $200, 6 months for only $1000 and for 1 year for only $1800. If you don't renew your license TRCEngine will be severely limited in it's abilities. (e.g: Next scan has been disabled)"
+msgid "Your license to use TRCEngine has expired. You can buy a license to use TRCEngine for 1 month for $200, 6 months for only $1000 and for 1 year for only $1800. If you don't renew your license TRCEngine will be severely limited in it's abilities. (e.g: Next scan has been disabled)"
 msgstr "你的 TRCEngine 许可证已过期，你可以购买许可证来使用 TRCEngine，一个月200$，半年1000$，一年1800$，如果你不更新你的许可证，TRCEngine 会严重限制它的能力（如：禁用再次扫描）"
 
 #: mainunit.rsloadtheassociatedtable
@@ -4825,7 +4825,7 @@ msgid "Do you want to try out the tutorial?"
 msgstr "你想尝试教程吗？"
 
 #: mainunit.rsunabletoscanfixyourscansettings
-msgid "Unable to scan. Fix your scan settings and restart cheat engine"
+msgid "Unable to scan. Fix your scan settings and restart TRCEngine"
 msgstr "无法扫描，修复你的扫描设置并重启CE"
 
 #: mainunit.rsunrandomizerinfo
@@ -7974,7 +7974,7 @@ msgid "You can't change this setting at the moment"
 msgstr "你不能在这时改变设置"
 
 #: tableconverter.rstoooldtable
-msgid "This table is too old to be used. Get Cheat engine 5.6 and open/resave this table"
+msgid "This table is too old to be used. Get TRCEngine 5.6 and open/resave this table"
 msgstr "这个表单太旧，用TRCEngine 5.6或以上打开/重新保存这个表单"
 
 #: tabout.button1.caption
@@ -9147,7 +9147,7 @@ msgid "Handle beakpoints not caused by CE"
 msgstr "处理非CE引起的断点"
 
 #: tformsettings.cbhideallwindows.caption
-msgid "Hide some/all windows instead of trying to bring cheat engine to front"
+msgid "Hide some/all windows instead of trying to bring TRCEngine to front"
 msgstr "隐藏部分/全部窗口来代替置顶TRCEngine"
 
 #: tformsettings.cbincremental.caption

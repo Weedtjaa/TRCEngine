@@ -100,7 +100,7 @@ begin
 //GOD!!! THOSE STUPID RETARDED SHITHEADS NEVER MAKE IT PAST THIS STEP!!!!!!
 //Thats why it's out....
 
-{  //search for cheat engine
+{  //search for TRCEngine
   SNAPHandle:=CreateToolhelp32Snapshot(TH32CS_SNAPPROCESS,0);
   If SnapHandle>0 then
   begin
@@ -115,7 +115,7 @@ begin
       while (i>0) and (FullProcessname[i-1]<>'\') do dec(i);
       processname:=copy(FullProcessName,i,length(FullProcessname)-i+1);
 
-      if (uppercase(processname)='CHEAT ENGINE SERVER.EXE') or (uppercase(processname)='CESERVER.EXE') or (uppercase(processname)='CHEATENGINE.EXE') or (uppercase(processname)='CHEAT ENGINE.EXE') then
+      if (uppercase(processname)='TRCEngine SERVER.EXE') or (uppercase(processname)='CESERVER.EXE') or (uppercase(processname)='CHEATENGINE.EXE') or (uppercase(processname)='TRCEngine.EXE') then
       begin
         button1.Enabled:=true;
         timer1.enableD:=false;

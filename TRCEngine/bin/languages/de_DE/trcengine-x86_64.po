@@ -1974,7 +1974,7 @@ msgstr "Die Signatur dieser Tabelle enthält kein SignedHash-Element"
 
 #: feces.rsselectyourcheatenginesignaturefile
 msgid "Select your TRCEngine signature file"
-msgstr "Wähle deine Cheat-Engine-Signaturdatei"
+msgstr "Wähle deine TRCEngine-Signaturdatei"
 
 #: feces.rsthistablehasbeenmodified
 msgid ""
@@ -5116,7 +5116,7 @@ msgstr "Möchtest du eine Kopfzeile mit Adressunterstützung?"
 
 #: mainunit.rsdoyouwanttogotothecheatenginewebsite
 msgid "Do you want to go to the TRCEngine website?"
-msgstr "Möchtest du auf die Cheat-Engine-Webseite gehen?"
+msgstr "Möchtest du auf die TRCEngine-Webseite gehen?"
 
 #: mainunit.rsdoyouwanttoprotectthistrainerfilefromediting
 msgid "Do you want to protect this trainer file from editing?"
@@ -5581,7 +5581,7 @@ msgstr "Skript ändern"
 
 #: mainunit.strclicktogohome
 msgid "Click here to go to the TRCEngine homepage"
-msgstr "Klicke hier, um auf die Cheat-Engine-Startseite zu kommen"
+msgstr "Klicke hier, um auf die TRCEngine-Startseite zu kommen"
 
 #: mainunit.strconfirmprocesstermination
 msgid "This will close the current process. Are you sure you want to do this?"
@@ -10282,9 +10282,9 @@ msgid "Handle beakpoints not caused by CE"
 msgstr "Nicht durch CE verursachte Haltepunkte behandeln"
 
 #: tformsettings.cbhideallwindows.caption
-msgid "Hide some/all windows instead of trying to bring cheat engine to front"
+msgid "Hide some/all windows instead of trying to bring TRCEngine to front"
 msgstr ""
-"Blende einige / alle Fenster aus, anstatt zu versuchen, Cheat-Engine nach vorne "
+"Blende einige / alle Fenster aus, anstatt zu versuchen, TRCEngine nach vorne "
 "zu bringen"
 
 #: tformsettings.cbincremental.caption
@@ -12645,7 +12645,7 @@ msgstr "Gigantisch"
 msgid ""
 "Puts the TRCEngine executable, dll's and other requirements into the trainer"
 msgstr ""
-"Fügt die ausführbare Cheat-Engine, dll's und andere Anforderungen in den "
+"Fügt die ausführbare TRCEngine, dll's und andere Anforderungen in den "
 "Trainer ein"
 
 #: tfrmexetrainergenerator.cbincludes.caption
@@ -20379,8 +20379,8 @@ msgstr "Die Suche diente einem anderen Zweck als der Erlangung der Position"
 #~ msgid "Read"
 #~ msgstr "Lesen"
 
-#~ msgid "Popup/Hide cheat engine"
-#~ msgstr "Popup / Hide Cheat-Engine"
+#~ msgid "Popup/Hide TRCEngine"
+#~ msgstr "Popup / Hide TRCEngine"
 
 #~ msgid "the value for the keypoll interval (%s is invalid)"
 #~ msgstr "Der Wert für das Schlüsselintervall (%s ist ungültig)"
@@ -20470,7 +20470,7 @@ msgstr "Die Suche diente einem anderen Zweck als der Erlangung der Position"
 
 #~ msgid ""
 #~ "Your license to use TRCEngine has expired. You can buy a license to use "
-#~ "cheat engine for 1 month for $200, 6 months for only $1000 and for 1 year "
+#~ "TRCEngine for 1 month for $200, 6 months for only $1000 and for 1 year "
 #~ "for only $1800. If you don't renew your license TRCEngine will be "
 #~ "severely limited in it's abilities. (e.g: Next scan has been disabled)"
 #~ msgstr ""
@@ -20696,10 +20696,10 @@ msgstr "Die Suche diente einem anderen Zweck als der Erlangung der Position"
 #~ "generiert. (Also update Cheat Engie)"
 
 #~ msgid ""
-#~ "This table is too old to be used. Get Cheat engine 5.6 and open/resave this "
+#~ "This table is too old to be used. Get TRCEngine 5.6 and open/resave this "
 #~ "table"
 #~ msgstr ""
-#~ "Dieser Table ist zu alt das er benutzt werden kann. Benutze Cheat engine 5.6 "
+#~ "Dieser Table ist zu alt das er benutzt werden kann. Benutze TRCEngine 5.6 "
 #~ "und öffnen den Table erneut. "
 
 #~ msgid "Donate"
@@ -21367,7 +21367,7 @@ msgstr "Die Suche diente einem anderen Zweck als der Erlangung der Position"
 #~ msgstr "Liste der Prozesse, die nicht ausgeblendet werden"
 
 #~ msgid ""
-#~ "Select the way cheat Engine hides/shows windows. (Will not work if a window "
+#~ "Select the way TRCEngine hides/shows windows. (Will not work if a window "
 #~ "that gets hidden or shown is not responding. E.g:Paused)"
 #~ msgstr ""
 #~ "Wähle die Art und Weise aus, in der die Engine Fenster versteckt / zeigt. "

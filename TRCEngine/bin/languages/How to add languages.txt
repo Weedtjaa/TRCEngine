@@ -46,4 +46,4 @@ msgstr "Valsspeel motor"
 
 (This is just an example, please don't translate blindly like this...)
 
-to test you would run cheat engine with --LANG nl_NL
+to test you would run TRCEngine with --LANG nl_NL

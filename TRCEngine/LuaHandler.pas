@@ -14347,7 +14347,7 @@ begin
     //0=everything
     //1=all handles from the opened process
     //2=all handles to the opened process
-    //3=all handles to cheat engine
+    //3=all handles to TRCEngine
 
     case filter of
       2:

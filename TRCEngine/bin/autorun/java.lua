@@ -760,7 +760,7 @@ function javaInjectAgent()
 
   java_StartListeneningForEvents()
 
-  JavaSymbols.register() --make these symbols available to all of cheat engine
+  JavaSymbols.register() --make these symbols available to all of TRCEngine
 
 
   java.capabilities=java_getCapabilities()

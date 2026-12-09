@@ -1,4 +1,4 @@
---version check update script for cheat engine
+--version check update script for TRCEngine
 --Don't like it? Just delete this file. Easy as that
 
 --For the translators:

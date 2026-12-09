@@ -1139,7 +1139,7 @@ msgid "The ultimap service couldn't get opened and also couldn't get created.  (
 msgstr ""
 
 #: dbk32functions.rsyouaremissingthedriver
-msgid "You are missing the driver. Try reinstalling cheat engine, and try to disable your anti-virus before doing so."
+msgid "You are missing the driver. Try reinstalling TRCEngine, and try to disable your anti-virus before doing so."
 msgstr ""
 
 #: dbk64secondaryloader.rserrorwhiletryingtoloadthedriveratpart
@@ -1590,7 +1590,7 @@ msgid "bcrypt could not be used"
 msgstr ""
 
 #: feces.rscheatenginesignaturefiles
-msgid "Cheat engine signature files"
+msgid "TRCEngine signature files"
 msgstr ""
 
 #: feces.rscouldnotopenthealgorithmprovider
@@ -1648,7 +1648,7 @@ msgid "Failed to get the signature size"
 msgstr ""
 
 #: feces.rsfailedtoloadcheatenginepublickey
-msgid "Failed to load cheat engine public key"
+msgid "Failed to load TRCEngine public key"
 msgstr ""
 
 #: feces.rsfailedtoloadprivatekey
@@ -1676,7 +1676,7 @@ msgid "This table's signature does not contain a SignedHash element"
 msgstr ""
 
 #: feces.rsselectyourcheatenginesignaturefile
-msgid "Select your cheat engine signature file"
+msgid "Select your TRCEngine signature file"
 msgstr ""
 
 #: feces.rsthistablehasbeenmodified
@@ -2288,7 +2288,7 @@ msgid "Plugins"
 msgstr "Plugins"
 
 #: formsettingsunit.rspopuphidecheatengine
-msgid "Popup/Hide cheat engine"
+msgid "Popup/Hide TRCEngine"
 msgstr ""
 
 #: formsettingsunit.rsrequiresdbvm
@@ -4532,7 +4532,7 @@ msgid "Language"
 msgstr ""
 
 #: mainunit.rslicenseexpired
-msgid "Your license to use TRCEngine has expired. You can buy a license to use cheat engine for 1 month for $200, 6 months for only $1000 and for 1 year for only $1800. If you don't renew your license TRCEngine will be severely limited in it's abilities. (e.g: Next scan has been disabled)"
+msgid "Your license to use TRCEngine has expired. You can buy a license to use TRCEngine for 1 month for $200, 6 months for only $1000 and for 1 year for only $1800. If you don't renew your license TRCEngine will be severely limited in it's abilities. (e.g: Next scan has been disabled)"
 msgstr ""
 
 #: mainunit.rsloadtheassociatedtable
@@ -4689,7 +4689,7 @@ msgid "Do you want to try out the tutorial?"
 msgstr ""
 
 #: mainunit.rsunabletoscanfixyourscansettings
-msgid "Unable to scan. Fix your scan settings and restart cheat engine"
+msgid "Unable to scan. Fix your scan settings and restart TRCEngine"
 msgstr ""
 
 #: mainunit.rsunrandomizerinfo
@@ -7804,7 +7804,7 @@ msgid "You can't change this setting at the moment"
 msgstr ""
 
 #: tableconverter.rstoooldtable
-msgid "This table is too old to be used. Get Cheat engine 5.6 and open/resave this table"
+msgid "This table is too old to be used. Get TRCEngine 5.6 and open/resave this table"
 msgstr ""
 
 #: tabout.button1.caption
@@ -8981,7 +8981,7 @@ msgid "Handle beakpoints not caused by CE"
 msgstr ""
 
 #: tformsettings.cbhideallwindows.caption
-msgid "Hide some/all windows instead of trying to bring cheat engine to front"
+msgid "Hide some/all windows instead of trying to bring TRCEngine to front"
 msgstr ""
 
 #: tformsettings.cbincremental.caption
@@ -10820,7 +10820,7 @@ msgid "List of processes that will not hide"
 msgstr ""
 
 #: tfrmexcludehide.label4.caption
-msgid "Select the way cheat Engine hides/shows windows. (Will not work if a window that gets hidden or shown is not responding. E.g:Paused)"
+msgid "Select the way TRCEngine hides/shows windows. (Will not work if a window that gets hidden or shown is not responding. E.g:Paused)"
 msgstr ""
 
 #: tfrmexcludehide.radiobutton1.caption

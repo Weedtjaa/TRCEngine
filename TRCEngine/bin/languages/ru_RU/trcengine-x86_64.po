@@ -9999,7 +9999,7 @@ msgstr "Центрировать TRCEngine при переносе на пере
 
 #: tframehotkeyconfig.cbhideallwindows.caption
 msgctxt "tframehotkeyconfig.cbhideallwindows.caption"
-msgid "Hide some/all windows instead of trying to bring cheat engine to front"
+msgid "Hide some/all windows instead of trying to bring TRCEngine to front"
 msgstr "Скрывать некоторые/все окна вместо попытки переноса TRCEngine на передний план"
 
 #: tframehotkeyconfig.cbstoponrelease.caption
@@ -11526,7 +11526,7 @@ msgid "List of processes that will not hide"
 msgstr "Процессы, которые не будут скрываться"
 
 #: tfrmexcludehide.label4.caption
-msgid "Select the way cheat Engine hides/shows windows. (Will not work if a window that gets hidden or shown is not responding. E.g:Paused)"
+msgid "Select the way TRCEngine hides/shows windows. (Will not work if a window that gets hidden or shown is not responding. E.g:Paused)"
 msgstr "Выберите способ скрытия/показа окон. (Не сработает, если окно не ответит. Например: процесс остановлен)"
 
 #: tfrmexcludehide.radiobutton1.caption

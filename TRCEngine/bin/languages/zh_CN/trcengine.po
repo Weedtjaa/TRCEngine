@@ -1135,7 +1135,7 @@ msgid "The ultimap service couldn't get opened and also couldn't get created.  (
 msgstr ""
 
 #: dbk32functions.rsyouaremissingthedriver
-msgid "You are missing the driver. Try reinstalling cheat engine, and try to disable your anti-virus before doing so."
+msgid "You are missing the driver. Try reinstalling TRCEngine, and try to disable your anti-virus before doing so."
 msgstr "你的驱动已丢失. 请重新安装 TRCEngine, 并且在安装之前禁用杀毒软件."
 
 #: dbk64secondaryloader.rserrorwhiletryingtoloadthedriveratpart
@@ -1582,8 +1582,8 @@ msgid "bcrypt could not be used"
 msgstr "无法使用 bcrypt"
 
 #: feces.rscheatenginesignaturefiles
-msgid "Cheat engine signature files"
-msgstr "Cheat engine 签名文件"
+msgid "TRCEngine signature files"
+msgstr "TRCEngine 签名文件"
 
 #: feces.rscouldnotopenthealgorithmprovider
 msgid "Could not open the algorithm provider"
@@ -1640,8 +1640,8 @@ msgid "Failed to get the signature size"
 msgstr "无法获取签名大小"
 
 #: feces.rsfailedtoloadcheatenginepublickey
-msgid "Failed to load cheat engine public key"
-msgstr "无法加载cheat engine公匙"
+msgid "Failed to load TRCEngine public key"
+msgstr "无法加载TRCEngine公匙"
 
 #: feces.rsfailedtoloadprivatekey
 msgid "Failed to load private key"
@@ -1668,8 +1668,8 @@ msgid "This table's signature does not contain a SignedHash element"
 msgstr "此表单的签名不包括SignedHash元素"
 
 #: feces.rsselectyourcheatenginesignaturefile
-msgid "Select your cheat engine signature file"
-msgstr "请选择你的cheat engine签名文件"
+msgid "Select your TRCEngine signature file"
+msgstr "请选择你的TRCEngine签名文件"
 
 #: feces.rsthistablehasbeenmodified
 msgid "This table has been modified. To load this table, remove the signature part with an editor (And check the file for suspicious things while you're at it)"
@@ -2275,7 +2275,7 @@ msgid "Plugins"
 msgstr "插件"
 
 #: formsettingsunit.rspopuphidecheatengine
-msgid "Popup/Hide cheat engine"
+msgid "Popup/Hide TRCEngine"
 msgstr "弹出/隐藏 TRCEngine"
 
 #: formsettingsunit.rsrequiresdbvm
@@ -4488,7 +4488,7 @@ msgid "Language"
 msgstr "语言"
 
 #: mainunit.rslicenseexpired
-msgid "Your license to use TRCEngine has expired. You can buy a license to use cheat engine for 1 month for $200, 6 months for only $1000 and for 1 year for only $1800. If you don't renew your license TRCEngine will be severely limited in it's abilities. (e.g: Next scan has been disabled)"
+msgid "Your license to use TRCEngine has expired. You can buy a license to use TRCEngine for 1 month for $200, 6 months for only $1000 and for 1 year for only $1800. If you don't renew your license TRCEngine will be severely limited in it's abilities. (e.g: Next scan has been disabled)"
 msgstr "TRCEngine 授权已过期. 你可以购买授权, 每月 $200, 6个月只需 $1000, 1年仅需 $1800. 如果不延长有效期软件将在功能上受到严格的限制. (如: 无法使用再次扫描)"
 
 #: mainunit.rsloadtheassociatedtable
@@ -4642,8 +4642,8 @@ msgid "Do you want to try out the tutorial?"
 msgstr "你想要尝试教程?"
 
 #: mainunit.rsunabletoscanfixyourscansettings
-msgid "Unable to scan. Fix your scan settings and restart cheat engine"
-msgstr "不能扫描.修复你的扫描设置并重新启动cheat engine"
+msgid "Unable to scan. Fix your scan settings and restart TRCEngine"
+msgstr "不能扫描.修复你的扫描设置并重新启动TRCEngine"
 
 #: mainunit.rsunrandomizerinfo
 msgid "This will scan for and change some routines that are commonly used to generate a random value so they always return the same. Please be aware that there is a chance it overwrites the wrong routines causing the program to crash, or that the program uses an unknown random generator. Continue?"
@@ -7728,7 +7728,7 @@ msgid "You can't change this setting at the moment"
 msgstr "你现在不能改变当前设置"
 
 #: tableconverter.rstoooldtable
-msgid "This table is too old to be used. Get Cheat engine 5.6 and open/resave this table"
+msgid "This table is too old to be used. Get TRCEngine 5.6 and open/resave this table"
 msgstr "生成表单的版本过于陈旧. 只能转换 TRCEngine 5.6 以上版本生成的表单"
 
 #: tformsettings.aboutlabel.caption
@@ -7859,7 +7859,7 @@ msgid "Handle beakpoints not caused by CE"
 msgstr "处理非CE引起的中断"
 
 #: tformsettings.cbhideallwindows.caption
-msgid "Hide some/all windows instead of trying to bring cheat engine to front"
+msgid "Hide some/all windows instead of trying to bring TRCEngine to front"
 msgstr "TRCEngine 置前时隐藏部分或全部的窗口"
 
 #: tformsettings.cbincremental.caption
